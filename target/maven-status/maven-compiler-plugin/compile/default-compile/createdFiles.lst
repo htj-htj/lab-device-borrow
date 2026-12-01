@@ -1,0 +1,11 @@
+com\lab\filter\EncodingFilter.class
+com\lab\entity\User.class
+com\lab\servlet\BorrowServlet.class
+com\lab\dao\BorrowDAO.class
+com\lab\dao\DeviceDAO.class
+com\lab\dao\UserDAO.class
+com\lab\entity\Device.class
+com\lab\entity\BorrowRecord.class
+com\lab\servlet\DeviceServlet.class
+com\lab\servlet\UserServlet.class
+com\lab\util\DBUtil.class
